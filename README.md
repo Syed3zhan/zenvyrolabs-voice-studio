@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎙️ Zenvyrolabs Advanced Voice Studio - Engineering Handbook
 
 Welcome to the Zenvyrolabs AI Engineering Internship! We are incredibly excited to see you tackle this project.
@@ -91,3 +92,6 @@ Troubleshooting:
 - If you get a massive red C++ Build Tools error while it tries to install `TTS`, don't panic. You don't actually need that specific library for the UI to run. Just manually install the other UI packages.
 
 Good luck, and happy coding!
+=======
+# zenvyrolabs-voice-studio
+>>>>>>> 8b73c4857577a3ca72e37e2884da1c7b324d1c1d
