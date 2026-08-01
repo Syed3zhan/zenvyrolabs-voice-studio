@@ -1,0 +1,10 @@
+model = "F5TTS_Base"
+ref_audio = "D:\\PROJECT\\voice-cloning-studio-main\\temp\\trimmed_ref_gen.wav"
+ref_text = "Thursday, October 31st. The city streets are crowded for the holiday, even with the rain. Hidden in the chaos is the element waiting."
+speed = 1.0
+nfe_step = 16
+gen_text = "Then let's get to work."
+output_dir = "D:\\PROJECT\\voice-cloning-studio-main"
+output_file = "podcast_line_3.wav"
+
+[voices]
